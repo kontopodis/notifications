@@ -1,0 +1,15 @@
+secure.py
+credentials.json
+token.json
+notifications.db
+<<<<<<< HEAD
+<<<<<<< HEAD
+gmail_credentials.json
+/package
+=======
+gmail_credentials.json
+>>>>>>> 77680f0 (gitignore)
+=======
+gmail_credentials.json
+/package
+>>>>>>> a5a4fb6 (done)
